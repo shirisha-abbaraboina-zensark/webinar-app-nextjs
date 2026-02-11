@@ -1,0 +1,154 @@
+.webinar-hero-section{
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: auto;
+    min-height: 500px;
+    background-image: url(/assets/business-webinar-training-webcast-hands-laptop_279525-18188.jpg);
+}
+
+/* Webinar on-demand styles */
+.ondemand-card {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.ondemand-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(16,185,129,0.12);
+}
+.recorded-badge {
+  background: rgba(0,0,0,0.62);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: inline-block;
+}
+.play-overlay {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.46);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+.play-overlay .play-triangle {
+  width: 0;
+  height: 0;
+  border-left: 18px solid #fff;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  margin-left: 4px;
+}
+.watch-btn {
+  display: inline-block;
+  margin: 18px auto 0;
+  padding: 12px 30px;
+  background: #10B981;
+  color: #fff;
+  border-radius: 9999px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 10px 28px rgba(16,185,129,0.12);
+  cursor: pointer;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.12s ease;
+}
+.watch-btn:hover {
+  transform: translateY(-3px);
+  background: #059669;
+}
+
+/* Modal styles */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+
+.modal {
+  background: #ffffff;
+  width: 100%;
+  max-width: 520px;
+  border-radius: 12px;
+  padding: 24px;
+  position: relative;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+}
+
+.modal h2 {
+  margin: 0 0 14px 0;
+  font-size: 1.18rem;
+}
+.modal .modal-close {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: transparent;
+  border: 0;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #666;
+}
+.modal .modal-close:hover {
+  background: rgba(0,0,0,0.04);
+  color: #222;
+}
+.modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modal form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.modal form input,
+.modal form textarea {
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.modal form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.submit-btn {
+  background: #10b981;
+  color: #fff;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+/* .modal-actions { display: flex; gap: 12px; margin-top: 14px; justify-content: flex-end; } */
+.submit-btn { background: #10B981; color: #fff; padding: 10px 18px; border-radius: 8px; border: none; font-weight: 700; cursor: pointer; }
+.submit-btn[disabled] { opacity: 0.6; cursor: default; }
+.cancel-btn { background: transparent; border: 0; color: #333; padding: 8px 12px; border-radius: 8px; cursor: pointer; }
